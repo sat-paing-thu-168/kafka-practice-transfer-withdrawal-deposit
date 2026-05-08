@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: DepositService
+  kafka:
+    consumer:
+      bootstrap-servers: localhost:9092
+      group-id: amount-deposit-event
+      isolation-level: read_committed # filter controls what kind of messages are consumed
+      properties:
+        spring.json.trusted.packages: com.kindergarten.ws.core.*
+server:
+  port: 0
